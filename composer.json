@@ -2,10 +2,15 @@
     "name": "d-scho/specifications",
     "description": "Implementation of the specification behavioral design pattern",
     "type": "library",
-    "license": "MIT",
+    "license": "BSD-2-Clause",
     "autoload": {
         "psr-4": {
             "DScho\\Specifications\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
         }
     },
     "require-dev": {

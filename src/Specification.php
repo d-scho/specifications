@@ -1,4 +1,12 @@
 <?php
+/*
+ * This file is part of d-scho/specifications.
+ *
+ * (c) 2025 David Schönhofen
+ *
+ * Licensed under the BSD 2-Clause License.
+ * See the LICENSE file for full license information.
+ */
 
 declare(strict_types=1);
 
@@ -13,7 +21,7 @@ abstract readonly class Specification
      * @param Specification<T> $other
      * @return Specification<T>
      */
-    public function and(Specification $other): Specification
+    final public function and(Specification $other): Specification
     {
         return new AndSpecification($this, $other);
     }
@@ -22,7 +30,7 @@ abstract readonly class Specification
      * @param Specification<T> $other
      * @return Specification<T>
      */
-    public function andNot(Specification $other): Specification
+    final public function andNot(Specification $other): Specification
     {
         return new AndNotSpecification($this, $other);
     }
@@ -31,7 +39,7 @@ abstract readonly class Specification
      * @param Specification<T> $other
      * @return Specification<T>
      */
-    public function or(Specification $other): Specification
+    final public function or(Specification $other): Specification
     {
         return new OrSpecification($this, $other);
     }
@@ -40,7 +48,7 @@ abstract readonly class Specification
      * @param Specification<T> $other
      * @return Specification<T>
      */
-    public function orNot(Specification $other): Specification
+    final public function orNot(Specification $other): Specification
     {
         return new OrNotSpecification($this, $other);
     }
@@ -48,7 +56,7 @@ abstract readonly class Specification
     /**
      * @return Specification<T>
      */
-    public function not(): Specification
+    final public function not(): Specification
     {
         return new NotSpecification($this);
     }

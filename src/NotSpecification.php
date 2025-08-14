@@ -1,4 +1,12 @@
 <?php
+/*
+ * This file is part of d-scho/specifications.
+ *
+ * (c) 2025 David Schönhofen
+ *
+ * Licensed under the BSD 2-Clause License.
+ * See the LICENSE file for full license information.
+ */
 
 declare(strict_types=1);
 
