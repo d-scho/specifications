@@ -7,6 +7,13 @@ See [LICENSE](LICENCE) for details.
 
 ---
 
+Install via
+```bash
+composer require d-scho/specifications
+```
+
+---
+
 See the `example` folder for an example case of managing deployment
 requests by different users for different environments.
 
