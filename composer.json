@@ -1,0 +1,26 @@
+{
+    "name": "d-scho/specifications",
+    "description": "Implementation of the specification behavioral design pattern",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "DScho\\Specifications\\": "src/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.3",
+        "phpstan/phpstan": "^2.1",
+        "friendsofphp/php-cs-fixer": "^3.86"
+    },
+    "scripts": {
+        "csfix": "vendor/bin/php-cs-fixer fix",
+        "phpstan": "vendor/bin/phpstan analyze",
+        "tests": "vendor/bin/phpunit",
+        "fixall": [
+            "@csfix",
+            "@phpstan",
+            "@tests"
+        ]
+    }
+}
