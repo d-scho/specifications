@@ -123,7 +123,7 @@ $request1 = new DeploymentRequest(
 );
 $request2 = new DeploymentRequest(
     actor: $leadButNotCeo,
-    deployment: new Deployment(env: Env::PRODUCTION, isHotfix: true)
+    deployment: new Deployment(env: Env::PRODUCTION, isHotfix: true),
 );
 
 echo 'Lead but not CEO can deploy to staging: ' . var_export($canDeployStaging->isSatisfiedBy($request1), true) . "." . PHP_EOL; // "Lead but not CEO can deploy to staging: true."
